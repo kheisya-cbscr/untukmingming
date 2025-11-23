@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Mingming ❤️</title>
+
+<style>
+    body {
+        font-family: "Poppins", sans-serif;
+        background: #ffd4e8;
+        text-align: center;
+        padding: 20px;
+        overflow-x: hidden;
+    }
+
+    /* ANIMASI JUDUL */
+    .judul {
+        font-size: 34px;
+        font-weight: bold;
+        color: #ff2f92;
+        animation: glow 2s infinite alternate;
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 12px #ff7bb7; }
+        to { text-shadow: 0 0 25px #ff2f92; }
+    }
+
+    .pesan {
+        background: white;
+        padding: 18px;
+        margin: 15px auto;
+        width: 90%;
+        border-radius: 15px;
+        box-shadow: 0 0 12px #ff8ec4;
+        font-size: 18px;
+        animation: fadein 2s ease-in-out;
+    }
+
+    @keyframes fadein {
+        from { opacity: 0; transform: translateY(20px);}
+        to { opacity: 1; transform: translateY(0);}
+    }
+
+    /* SLIDESHOW */
+    .slideshow {
+        margin: 20px auto;
+        width: 90%;
+        max-width: 350px;
+        background: white;
+        padding: 10px;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 0 18px #ff7bb7;
+    }
+
+    .slideshow img {
+        width: 100%;
+        height: 350px;
+        object-fit: contain; /* ANTI PENYET */
+        background: #ffffff;
+        border-radius: 15px;
+        display: none;
+        animation: muncul 0.7s ease-out;
+    }
+
+    @keyframes muncul {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+    }
+
+    .caption {
+        margin-top: 10px;
+        font-size: 17px;
+        background: #ffffffc4;
+        padding: 10px;
+        width: 85%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;
+        box-shadow: 0 0 10px #ff9bca;
+        animation: fadein 1s;
+    }
+
+    /* PANTUN BOX */
+    .pantun {
+        background: white;
+        margin-top: 20px;
+        padding: 15px;
+        border-radius: 15px;
+        width: 90%;
+        box-shadow: 0 0 12px #ff84bd;
+        font-size: 17px;
+        line-height: 26px;
+    }
+
+    /* TOMBOL */
+    .btn {
+        display: block;
+        margin: 18px auto;
+        padding: 12px 20px;
+        background: #ff4fa8;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        cursor: pointer;
+        width: 70%;
+        box-shadow: 0 0 10px #ff2f92;
+        transition: 0.2s;
+    }
+
+    .btn:hover {
+        transform: scale(1.07);
+        background: #ff2f92;
+    }
+
+    /* SAJAK JEPANG */
+    .jepang {
+        margin-top: 20px;
+        padding: 15px;
+        background: #fff;
+        border-radius: 15px;
+        width: 90%;
+        box-shadow: 0 0 12px #ffa3cd;
+        font-size: 18px;
+        line-height: 28px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="judul">Untuk Mingming ❤️</div>
+
+<div class="pesan">
+    Kamu itu yang pertama… dan bakal selalu jadi yang pertama selamanya.  
+    Kamu cukup, kamu hebat, kamu cantik.  
+    Jangan OVT ya sayangku !!
+    Aku cinta kamu.  
+</div>
+
+<!-- FOTO -->
+<div class="slideshow">
+    <img id="slide" src="foto1.jpg" style="display:block;">
+</div>
+
+<div class="caption" id="captionText">Foto ini gemes banget, kmu disini ckepp😳💕</div>
+
+<!-- PANTUN -->
+<div class="pantun">
+    🌺 Pantun untuk Mingming 🌺<br><br>
+
+    Pergi ke taman melihat bunga, <br>
+    Bunganya indah memikat hati. <br>
+    Dari banyak orang di dunia, <br>
+    Cuma kamu yang paling berarti. 💗<br><br>
+    
+    Naik sepeda keliling kota, <br>
+    Ketemu kamu langsung bahagia. <br>
+    Jangan overthinking apa-apa, <br>
+    Hatiku cuma buat kamu saja. 💞
+</div>
+
+<!-- SAJAK JEPANG -->
+<div class="jepang">
+    🌸Pesan sederhana untuk kamu🌸<br><br>
+
+    君の笑顔は、私の一日を照らす光。<br>
+    Kimi no egao wa, watashi no ichinichi wo terasu hikari.<br>
+    Senyumanmu adalah cahaya yang menerangi hariku. ❤️<br><br>
+
+    君と出会って、世界が少し優しくなった。<br>
+Kimi to deatte, sekai ga sukoshi yasashiku natta.<br>
+ Sejak bertemu kamu, dunia jadi lebih lembut. 💗
+</div>
+
+<!-- BUTTON TIKTOK -->
+<button class="btn" onclick="window.location.href='https://vt.tiktok.com/ZSfSkjNGt/'">
+    🎥 Pesan Tiktok untuk Kamu
+</button>
+
+<!-- BUTTON WHATSAPP -->
+<button class="btn" onclick="kirimWA()">
+    💌 Kirim Balasan ke Aku
+</button>
+
+<script>
+/* SLIDESHOW WITH CAPTION */
+let fotoIndex = 0;
+let fotoList = ["foto1.jpg", "foto2.jpg", "foto3.jpg"];
+let captionList = [
+    "Foto ini gemes banget,jdi mkin syg amaa kamu 😳💕",
+    "Kamu tu lucu bgt sumpaaa, bikin ak jatu cinta tiap hari 😭❤️",
+    "Nih orang yang selalu aku pilih, dari awal sampai selamanya 💘"
+];
+
+function slideshow() {
+    fotoIndex = (fotoIndex + 1) % fotoList.length;
+    let slide = document.getElementById("slide");
+    slide.style.display = "none";
+
+    setTimeout(() => {
+        slide.src = fotoList[fotoIndex];
+        slide.style.display = "block";
+    }, 200);
+
+    document.getElementById("captionText").textContent = captionList[fotoIndex];
+}
+
+setInterval(slideshow, 3200);
+
+/* BUTTON WHATSAPP */
+function kirimWA() {
+    const nomor = "6283840049989";
+    const pesan = encodeURIComponent("aku udah lihat isi nya , untuk awalan bagus banget. aku masih nunggu hadiah selanjutnya");
+    window.location.href = `https://wa.me/${nomor}?text=${pesan}`;
+}
+</script>
+
+</body>
+</html>
+
